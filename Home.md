@@ -4,38 +4,38 @@ Add unit tests for checking functions in sematcic.dashboard and shinydashboard.
 
 Implemented from shinydashboard:
 
- box 
- sidebarMenu
- dashboardBody 
- dashboardHeader 
- dashboardPage 
- dashboardSidebar 
- menuItem 
- menuSubItem 
- renderValueBox 
- tabItem 
- tabItems 
- valueBox 
- valueBoxOutput
- dropdownMenu 
- dropdownMenuOutput 
- infoBox 
- infoBoxOutput 
- messageItem 
- notificationItem 
- renderDropdownMenu 
- renderInfoBox 
- tabBox
- taskItem 
+- box 
+- sidebarMenu
+- dashboardBody 
+- dashboardHeader 
+- dashboardPage 
+- dashboardSidebar 
+- menuItem 
+- menuSubItem 
+- renderValueBox 
+- tabItem 
+- tabItems 
+- valueBox 
+- valueBoxOutput
+- dropdownMenu 
+- dropdownMenuOutput 
+- infoBox 
+- infoBoxOutput 
+- messageItem 
+- notificationItem 
+- renderDropdownMenu 
+- renderInfoBox 
+- tabBox
+- taskItem 
 
 Not implemented from shinydashboard:
 
- menuItemOutput 
- renderMenu  
- sidebarMenuOutput 
- sidebarSearchForm 
- sidebarUserPanel  
- updateTabItems 
+- menuItemOutput 
+- renderMenu  
+- sidebarMenuOutput 
+- sidebarSearchForm 
+- sidebarUserPanel  
+- updateTabItems 
 
 Arguments:
 
