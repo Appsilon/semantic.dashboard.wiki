@@ -1,9 +1,4 @@
-Add unit tests for checking functions in sematcic.dashboard and shinydashboard.
-
-
-
-Implemented from shinydashboard:
-
+Functions from _shinydashboard_ implemented in _semantic.dashboard_:
 - box 
 - sidebarMenu
 - dashboardBody 
@@ -28,8 +23,7 @@ Implemented from shinydashboard:
 - tabBox
 - taskItem 
 
-Not implemented from shinydashboard:
-
+Functions from _shinydashboard_ *not* implemented in _semantic.dashboard_:
 - menuItemOutput 
 - renderMenu  
 - sidebarMenuOutput 
@@ -41,10 +35,10 @@ Arguments:
 
 <table class="table" style="width: auto !important; margin-left: auto; margin-right: auto;">
 <thead><tr>
-<th style="text-align:left;"> fun </th>
-   <th style="text-align:left;"> common </th>
-   <th style="text-align:left;"> only_shiny </th>
-   <th style="text-align:left;"> only_semantic </th>
+<th style="text-align:left;"> function </th>
+   <th style="text-align:left;"> common arguments </th>
+   <th style="text-align:left;"> only in shinydashboard </th>
+   <th style="text-align:left;"> only in semantic.dashboard </th>
   </tr></thead>
 <tbody>
 <tr>
