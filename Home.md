@@ -22,11 +22,11 @@ Functions from _shinydashboard_ implemented in _semantic.dashboard_:
 - renderInfoBox 
 - tabBox
 - taskItem 
-
-Functions from _shinydashboard_ *not* implemented in _semantic.dashboard_:
 - menuItemOutput 
 - renderMenu  
 - sidebarMenuOutput 
+
+Functions from _shinydashboard_ *not* implemented in _semantic.dashboard_:
 - sidebarSearchForm 
 - sidebarUserPanel  
 - updateTabItems 
